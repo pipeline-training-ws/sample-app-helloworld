@@ -1,8 +1,8 @@
 /**
 Here we see how the entire pipeline gets externalized as a template to a Shared Library
-env.SHARED_ vars should be injected from (Folder) environment properties
-Alternative, the Shared Library can be coconfigured either on folder level or Controller level
-**/
+env.SHARED_ vars can be injected from (Folder) environment properties
+Alternative, the Shared Library can be configured via Configuration as Code (CaC) on the Controller level or from folder level
+**/      
 
 env.SHAREDLIB_GIT_SERVER = env.SHAREDLIB_GIT_SERVER ?: "https://github.com"
 env.SHAREDLIB_GIT_ORG = env.SHAREDLIB_GIT_ORG ?: "pipeline-training-ws"
