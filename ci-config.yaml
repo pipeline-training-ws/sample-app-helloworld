@@ -1,4 +1,4 @@
-app : 'Hello World'
+app: 'Hello World'
 ci:
   hello: world
   firstName: Andreas
